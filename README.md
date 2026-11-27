@@ -65,3 +65,6 @@ This dashboard helps businesses make better data-driven decisions by:
 
 Overall Impact:The dashboard converts raw e-commerce sales data into an interactive analytical report that helps businesses monitor performance, understand profitability and make informed decisions.
 
+Overall Dashboard
+
+https://github.com/rishika220/E-Commerce-Sales-Dashboard/blob/main/Screenshot%202026-11-28%20002802.png 
